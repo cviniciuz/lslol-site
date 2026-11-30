@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {suggestOdds} from '../src/odds.js';
+const target={id:'next',teamA:'a',teamB:'b',date:'2026-10-10',time:'20:00'};
+const played=(id,date,scoreA=2,scoreB=0)=>({id,date,time:'20:00',teamA:'a',teamB:'b',scoreA,scoreB,status:'completed'});
+test('no history is balanced; incomplete participants have no suggestion',()=>{const s=suggestOdds({matches:[]},target);assert.equal(s.oddsA,200);assert.equal(s.oddsB,200);assert.equal(s.probA,.5);assert.equal(suggestOdds({matches:[]},{...target,teamB:null}),null);});
+test('winning streak lowers winner odds and swapping sides swaps estimates',()=>{const t={matches:[played('one','2026-10-01'),played('two','2026-10-02'),played('three','2026-10-03')]};const s=suggestOdds(t,target),swap=suggestOdds(t,{...target,teamA:'b',teamB:'a'});assert.ok(s.oddsA<200&&s.oddsB>200);assert.equal(s.teamA.streak,3);assert.equal(s.teamB.streak,-3);assert.equal(s.oddsA,swap.oddsB);assert.ok(Math.abs(s.probA+swap.probA-1)<1e-12);});
+test('future results and the target itself cannot leak into suggestions',()=>{const clean=suggestOdds({matches:[played('past','2026-10-01')]},target);const s=suggestOdds({matches:[played('past','2026-10-01'),played('future','2026-10-12',0,2),{...played('next','2026-10-09',0,2)}]},target);assert.deepEqual(s,clean);});

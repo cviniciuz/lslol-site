@@ -1,0 +1,112 @@
+{
+"any": {
+"src": "/api/profiles/photo/17",
+"cut": "assets/cartinhas/cut/any-17.webp",
+"ok": true
+},
+"carloz": {
+"src": "/api/profiles/photo/16",
+"cut": "assets/cartinhas/cut/carloz-16.webp",
+"ok": true
+},
+"che": {
+"src": "/api/profiles/photo/69",
+"cut": "assets/cartinhas/cut/che-69.webp",
+"ok": true
+},
+"crows": {
+"src": "/api/profiles/photo/60",
+"cut": "assets/cartinhas/cut/crows-60.webp",
+"ok": true
+},
+"dusk": {
+"src": "/api/profiles/photo/51",
+"cut": "assets/cartinhas/cut/dusk-51.webp",
+"ok": true
+},
+"feudalismo": {
+"src": "/api/profiles/photo/83",
+"cut": "assets/cartinhas/cut/feudalismo-83.webp",
+"ok": true
+},
+"fiddle-castro": {
+"src": "/api/profiles/photo/26",
+"cut": "assets/cartinhas/cut/fiddle-castro-26.webp",
+"ok": true
+},
+"haze-king": {
+"src": "/api/profiles/photo/22",
+"cut": "assets/cartinhas/cut/haze-king-22.webp",
+"ok": true
+},
+"kallifon": {
+"src": "/api/profiles/photo/80",
+"cut": "assets/cartinhas/cut/kallifon-80.webp",
+"ok": true
+},
+"lobo-gozador": {
+"src": "/api/profiles/photo/73",
+"cut": "assets/cartinhas/cut/lobo-gozador-73.webp",
+"ok": true
+},
+"marinha05": {
+"src": "/api/profiles/photo/10",
+"cut": "assets/cartinhas/cut/marinha05-10.webp",
+"ok": true
+},
+"nedibs": {
+"src": "/api/profiles/photo/87",
+"cut": "assets/cartinhas/cut/nedibs-87.webp",
+"ok": false
+},
+"oliee": {
+"src": "/api/profiles/photo/20",
+"cut": "assets/cartinhas/cut/oliee-20.webp",
+"ok": true
+},
+"raiden-b-mei": {
+"src": "/api/profiles/photo/78",
+"cut": "assets/cartinhas/cut/raiden-b-mei-78.webp",
+"ok": false
+},
+"russo": {
+"src": "/api/profiles/photo/63",
+"cut": "assets/cartinhas/cut/russo-63.webp",
+"ok": true
+},
+"sphuleta": {
+"src": "/api/profiles/photo/56",
+"cut": "assets/cartinhas/cut/sphuleta-56.webp",
+"ok": false
+},
+"spirt": {
+"src": "/api/profiles/photo/35",
+"cut": "assets/cartinhas/cut/spirt-35.webp",
+"ok": false
+},
+"toxic": {
+"src": "/api/profiles/photo/38",
+"cut": "assets/cartinhas/cut/toxic-38.webp",
+"ok": true
+},
+"traira": {
+"src": "/api/profiles/photo/86",
+"cut": "assets/cartinhas/cut/traira-86.webp",
+"ok": false
+},
+"xurimp": {
+"src": "/api/profiles/photo/76",
+"cut": "assets/cartinhas/cut/xurimp-76.webp",
+"ok": true
+},
+"zmitu": {
+"src": "/api/profiles/photo/15",
+"cut": "assets/cartinhas/cut/zmitu-15.webp",
+"ok": true
+},
+"zuoeni": {
+"src": "/api/profiles/photo/18",
+"cut": "assets/cartinhas/cut/zuoeni-18.webp",
+"ok": true
+}
+}

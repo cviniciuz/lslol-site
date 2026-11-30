@@ -1,0 +1,154 @@
+/* =========================================================
+   Wiki LSLOL — camada visual 2026 (carregada por último)
+   ========================================================= */
+
+/* ---------- base ---------- */
+.tl-main{max-width:1240px}
+#wk-app{animation:wkp-in .35s var(--ease,ease) both}
+@keyframes wkp-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.wk-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.wk-head .wk-title{margin:0!important}
+.wk-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid var(--stroke2);background:var(--glass2);color:var(--ink);font:700 13px "Space Grotesk",sans-serif;letter-spacing:.02em;transition:.2s;white-space:nowrap}
+.wk-btn:hover{border-color:var(--green);color:var(--green);transform:translateY(-1px)}
+
+/* títulos de seção mais limpos */
+.st-h{display:flex!important;gap:12px;flex-wrap:wrap}
+.st-h small{align-self:center}
+
+/* tabelas */
+.st-scroll{border-radius:16px}
+.wk-table tbody tr,.wk-mt tbody tr{transition:background .15s}
+.wk-table tbody tr:hover,.wk-mt tbody tr:hover{background:rgba(70,214,140,.05)}
+.wk-num{text-align:right!important;font-variant-numeric:tabular-nums}
+th.wk-num{text-align:right!important}
+.wk-good{color:var(--green)}.wk-bad{color:#ff8a7c}
+
+/* ---------- caixa de informações (lateral) ---------- */
+.wk-box{border-top:3px solid var(--green)!important;background:linear-gradient(180deg,color-mix(in srgb,var(--green) 9%,transparent),transparent 140px),var(--glass)!important}
+.wk-box dl{row-gap:4px}
+.wk-box dt{color:var(--dim)!important}
+
+/* ---------- banner (herói) ---------- */
+.wk-ban{min-height:290px!important;padding:28px 30px!important;border-color:color-mix(in srgb,var(--green) 35%,transparent)!important;box-shadow:0 30px 60px -30px color-mix(in srgb,var(--green) 45%,#000),var(--shadow)!important}
+.wk-ban::after{background:linear-gradient(90deg,rgba(4,9,8,.96) 0%,rgba(4,9,8,.78) 38%,rgba(4,9,8,.2) 75%,rgba(4,9,8,.05) 100%),linear-gradient(0deg,rgba(4,9,8,.85),transparent 55%)!important}
+.wk-ban .wk-title{font-size:clamp(44px,6.4vw,86px)!important;line-height:.95!important;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.wk-tagpre{font:700 13px "Space Grotesk",sans-serif!important;letter-spacing:.18em;color:var(--green);-webkit-text-fill-color:var(--green);background:none;opacity:.9}
+.wk-ban-aka{opacity:.85}
+.wk-quote{font-size:16px!important;margin-top:6px!important}
+.wk-ban:has(.wk-face.big){padding-top:28px!important;padding-right:260px!important}
+.wk-ban .wk-face.big{width:200px!important;height:200px!important;right:34px!important;top:calc(50% - 100px)!important;bottom:auto!important;border:4px solid var(--green)!important;box-shadow:0 0 0 8px color-mix(in srgb,var(--green) 18%,transparent),0 24px 50px -10px rgba(0,0,0,.8)!important}
+
+/* selos (chips) */
+.wk-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:4px}
+.wk-chip{display:inline-flex;align-items:center;gap:7px;padding:5px 12px 5px 6px;border-radius:999px;background:rgba(4,9,8,.6);border:1px solid rgba(255,255,255,.12);color:var(--ink);font:700 12px "Space Grotesk",sans-serif;letter-spacing:.03em;backdrop-filter:blur(6px)}
+.wk-chip:not(.team){padding-left:12px}
+.wk-chip .wk-logo{width:22px!important;height:22px!important}
+.wk-chip.team{border-color:color-mix(in srgb,var(--green) 55%,transparent)}
+.wk-chip.gold{color:#1a1503;background:linear-gradient(120deg,#f3d873,#c9a63e);border-color:transparent}
+.wk-chip.r-top{color:#f0b84a}.wk-chip.r-jg{color:#5ee49a}.wk-chip.r-mid{color:#7cc9f2}.wk-chip.r-adc{color:#ff8a7c}.wk-chip.r-sup{color:#cfa6f6}
+a.wk-chip:hover{border-color:var(--green)}
+
+/* barra de ações do banner */
+.wk-ban-acts{top:16px!important;bottom:auto!important;right:16px!important;gap:6px!important;padding:5px;border-radius:999px;background:rgba(4,9,8,.55);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(8px)}
+.wk-ban-acts .wk-share,.wk-ban-acts .wk-edit{border-radius:999px!important;border:0!important;background:transparent!important;padding:7px 12px!important;color:#dfeee6!important;font-size:12px!important}
+.wk-ban-acts .wk-share:hover,.wk-ban-acts .wk-edit:hover{background:rgba(255,255,255,.1)!important;color:#fff!important}
+.wk-ban-acts .wk-edit{background:var(--green)!important;color:#06140e!important}
+.wk-ban-acts .wk-edit:hover{background:#fff!important;color:#06140e!important}
+@media(max-width:1180px){.wk-ban-acts span{display:none}}
+
+/* faixa "sobre" */
+.wk-about{border-radius:14px;background:var(--glass)!important;border-color:var(--stroke2)!important}
+
+/* troféus */
+.wk-trophies a{border-radius:12px!important}
+
+/* ---------- lista de jogadores ---------- */
+.wk-filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 16px}
+.wk-filters input[type=search]{flex:1 1 220px;max-width:320px;padding:10px 14px;border-radius:999px;border:1px solid var(--stroke2);background:var(--glass);color:var(--ink);font:500 14px "Space Grotesk",sans-serif}
+.wk-filters input[type=search]:focus{outline:2px solid var(--green);outline-offset:-1px}
+.wk-seg{display:inline-flex;padding:4px;border-radius:999px;border:1px solid var(--stroke2);background:var(--glass);gap:2px;flex-wrap:wrap}
+.wk-seg button{padding:7px 12px;border-radius:999px;border:0;background:transparent;color:var(--muted);font:700 12px "Space Grotesk",sans-serif;cursor:pointer}
+.wk-seg button.on{background:var(--green);color:#06140e}
+.wk-tg{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);cursor:pointer}
+.wk-tg input{accent-color:var(--green);width:16px;height:16px}
+.wk-pcell{display:flex;align-items:center;gap:10px;color:var(--ink)}
+.wk-pcell:hover b{color:var(--green)}
+.wk-av{flex:none;width:36px;height:36px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#0b1814;border:2px solid var(--tc,var(--green));font:400 16px Bimazone,sans-serif;color:var(--tc,var(--green));font-style:normal}
+.wk-av img{width:100%;height:100%;object-fit:cover}
+.wk-plist tr[hidden]{display:none}
+
+/* ---------- cards de times ---------- */
+.wk-card{border-top:3px solid var(--tc)!important;background:radial-gradient(120% 70% at 50% 0,color-mix(in srgb,var(--tc) 16%,transparent),transparent 70%),var(--glass)!important;transition:transform .2s,box-shadow .2s,border-color .2s!important}
+.wk-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -18px color-mix(in srgb,var(--tc) 70%,#000)!important;border-color:var(--tc)!important}
+.wk-card .wk-logo.lg{transition:transform .3s}.wk-card:hover .wk-logo.lg{transform:scale(1.08)}
+.wk-stars{position:absolute;top:8px;left:10px;color:#e8c95a;font-size:11px;letter-spacing:1px}
+.wk-stars i{font-style:normal;margin-left:3px;font-size:10px}
+.wk-live-tag{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:999px;font:700 9px "Space Grotesk",sans-serif;letter-spacing:.1em;font-style:normal;color:var(--tc);border:1px solid color-mix(in srgb,var(--tc) 60%,transparent)}
+
+/* ---------- campeonatos em cards ---------- */
+.wk-tcs{display:grid;gap:10px}
+.wk-era-h{grid-column:1/-1;display:flex;align-items:baseline;gap:12px;margin:22px 0 2px;font:400 22px Bimazone,Impact,sans-serif;color:var(--ink)}
+.wk-era-h span{font:700 12px "Space Grotesk",sans-serif;letter-spacing:.14em;color:var(--green);padding:3px 10px;border-radius:999px;border:1px solid var(--stroke2)}
+.wk-tc{display:grid;grid-template-columns:84px 1fr minmax(0,320px);align-items:center;gap:16px;padding:14px 18px;border-radius:16px;border:1px solid var(--stroke);border-left:4px solid var(--tc);background:linear-gradient(90deg,color-mix(in srgb,var(--tc) 12%,transparent),transparent 45%),var(--glass);color:var(--ink);transition:.2s}
+.wk-tc:hover{transform:translateX(4px);border-color:color-mix(in srgb,var(--tc) 60%,transparent)}
+.wk-tc-y{font:400 30px Bimazone,Impact,sans-serif;color:var(--tc)}
+.wk-tc-b strong{display:block;font-size:17px}.wk-tc-b small{color:var(--muted);font-size:12px}
+.wk-tc-c{display:flex;align-items:center;gap:10px;justify-self:end}
+.wk-tc-c .wk-logo{width:40px!important;height:40px!important}
+.wk-tc-c span{display:grid;line-height:1.25}
+.wk-tc-c small{font:700 10px "Space Grotesk",sans-serif;letter-spacing:.12em;color:#e8c95a}
+.wk-tc-c em{font-style:normal;font-size:11px;color:var(--dim)}
+.wk-tc.live{border-left-color:#ff6b5e}
+.wk-tc.live .wk-live{justify-self:end;animation:wkp-pulse 1.6s infinite}
+@keyframes wkp-pulse{50%{opacity:.45}}
+
+/* banner do campeonato */
+.wk-ban.tour{--green:var(--tc)}
+.wk-ban.tour .wk-ban-logo{opacity:.5!important;width:240px!important;height:240px!important}
+
+/* ---------- transferências: linha do tempo ---------- */
+.wk-tl{list-style:none;margin:0;padding:0;position:relative}
+.wk-tl::before{content:"";position:absolute;left:31px;top:0;bottom:0;width:2px;background:linear-gradient(var(--stroke2),transparent)}
+.wk-tl li{position:relative;display:grid;grid-template-columns:64px 44px 1fr;gap:12px;align-items:start;padding:12px 0}
+.wk-tl li[hidden]{display:none}
+.wk-tl li.wk-tl-m{display:block;padding:22px 0 6px 78px;font:400 22px Bimazone,Impact,sans-serif;color:var(--ink)}
+.wk-tl-d{position:relative;z-index:1;display:grid;justify-items:center;width:62px;padding:6px 0;border-radius:12px;background:var(--bg1,#071014);border:1px solid var(--stroke2);font:400 22px Bimazone,Impact,sans-serif;line-height:1;color:var(--ink)}
+.wk-tl-d small{font:700 10px "Space Grotesk",sans-serif;letter-spacing:.1em;color:var(--green);text-transform:uppercase;margin-top:3px}
+.wk-tl .wk-av{width:44px;height:44px}
+.wk-tl-b{padding:10px 14px;border-radius:14px;background:var(--glass);border:1px solid var(--stroke)}
+.wk-tl li.rum .wk-tl-b{border-style:dashed;opacity:.88}
+.wk-tl-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.wk-tl-h a b{color:var(--ink)}.wk-tl-h a:hover b{color:var(--green)}
+.wk-tl-mv{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.wk-arrow{color:var(--green);font-weight:700}
+.wk-tl-b>small{color:var(--muted);font-size:12px;line-height:1.5;display:block}
+
+/* ---------- comparar ---------- */
+.wk-ch-h{border-radius:18px!important}
+.wk-cb .t{border-radius:999px;overflow:hidden}
+.wk-cb i.l{background:linear-gradient(90deg,transparent,var(--green))!important}
+.wk-cb i.r{background:linear-gradient(90deg,var(--green),transparent)!important}
+.wk-cmp-pick input{border-radius:999px!important;padding:12px 18px!important}
+.wk-cmp-pick button{border-radius:999px!important}
+
+/* ---------- celular ---------- */
+@media(max-width:760px){
+ .wk-ban{min-height:0!important;padding:18px!important}
+ .wk-ban:has(.wk-face.big){padding:132px 18px 18px!important}
+ .wk-ban .wk-face.big{width:104px!important;height:104px!important;right:auto!important;left:18px;top:18px!important;bottom:auto!important}
+ .wk-ban .wk-title{font-size:clamp(34px,11vw,52px)!important}
+ .wk-ban-acts{top:14px!important;right:12px!important}
+ .wk-tc{grid-template-columns:56px 1fr;gap:10px;padding:12px}
+ .wk-tc-y{font-size:22px}
+ .wk-tc-c,.wk-tc.live .wk-live{grid-column:1/-1;justify-self:start}
+ .wk-tl::before{left:23px}
+ .wk-tl li{grid-template-columns:48px 1fr;gap:10px}
+ .wk-tl .wk-av{display:none}
+ .wk-tl-d{width:46px;font-size:18px}
+ .wk-tl li.wk-tl-m{padding-left:58px;font-size:18px}
+ .wk-filters input[type=search]{max-width:none}
+ .wk-plist td:nth-child(4),.wk-plist th:nth-child(4),.wk-plist td:nth-child(7),.wk-plist th:nth-child(7){display:none}
+ .wk-head .wk-btn{padding:8px 12px;font-size:12px}
+}
+.wk-ban.tour .wk-title{font-size:clamp(36px,4.4vw,62px)!important}
+.wk-ban.team:not(.tour) .wk-title{font-size:clamp(40px,5.4vw,74px)!important}

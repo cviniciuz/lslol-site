@@ -1,0 +1,30 @@
+body main{max-width:1480px}
+.admin-overview{padding:24px;border:1px solid #294d69;border-radius:12px;background:linear-gradient(130deg,#0d2135,#0b1725);margin:24px 0}
+.overview-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+.overview-metrics>div{padding:16px;background:#0a1728;border:1px solid #2a506c;border-radius:8px}
+.overview-metrics small{font-size:12px;letter-spacing:0;color:#a4c5dc;display:block}
+.overview-metrics strong{display:block;font-size:28px;color:#61d9ff;margin-top:8px}
+.accounts-details{border:1px solid #28475f;border-radius:8px;padding:14px 16px;margin-bottom:24px}
+.accounts-details summary{cursor:pointer;font-weight:700;color:#c3e8ff}
+.overview-filters{display:grid;grid-template-columns:2fr 1.2fr 1fr auto auto;gap:12px;align-items:end;margin:16px 0}
+.overview-filters label{min-width:0}
+.overview-filters button{min-height:44px;background:#15496b;border-color:#3887ae;border-radius:6px}
+.table-scroll{max-width:100%;overflow:auto}
+.admin-overview table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.5}
+.admin-overview th,.admin-overview td{padding:13px 10px;border-bottom:1px solid #234159;text-align:left;vertical-align:top}
+.admin-overview th{color:#8edfff;font-size:11px;letter-spacing:.2px;background:#0c1c2d;white-space:nowrap}
+.admin-overview td{color:#c6d9e7}
+.admin-overview tbody tr:hover{background:#16334a}
+.admin-overview td:first-child{color:#e4f6ff}
+.admin-overview td.chosen-team{color:#65dcff;font-weight:700;min-width:130px}
+.bet-status{display:inline-block;border-radius:5px;padding:5px 8px;white-space:nowrap;font-size:11px;border:1px solid #3c6280;background:#17324b}
+.status-pending{color:#91e6ff}.status-void{color:#a9bacb;background:#1b2836}.status-won{color:#a2edc3}.status-lost{color:#f6aba8}.status-cashout{color:#b0ccff;background:#1d3156}
+.distribution-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}
+.distribution-grid article{background:linear-gradient(130deg,#133954,#0c2135);border:1px solid #347497;border-left:3px solid #41d5ff;border-radius:8px;padding:16px}
+.distribution-grid small{font-size:11px;color:#acc8dc;letter-spacing:0;line-height:1.6;display:block}
+.distribution-grid h3{font-family:var(--ui);font-size:19px;margin:12px 0;color:#e6f6ff}
+.distribution-grid strong{font-size:26px;color:#70dfff}.distribution-grid strong span{font-size:12px;font-weight:400}
+.distribution-grid p{font-size:12px;line-height:1.6;color:#b2cadb;margin-bottom:0}
+.admin-overview h2{font-size:25px}.admin-overview h3{font-size:20px}
+@media(max-width:1000px){.overview-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.overview-filters label:first-child{grid-column:1/-1}}
+@media(max-width:600px){.admin-overview{padding:16px;margin:18px 0}.overview-metrics{grid-template-columns:1fr 1fr;gap:8px}.overview-metrics>div{padding:12px}.overview-metrics strong{font-size:24px}.distribution-grid{grid-template-columns:1fr}.admin-overview table{min-width:750px}.admin-overview h2{font-size:21px}body main{padding:20px 12px}}

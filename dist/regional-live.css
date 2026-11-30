@@ -1,0 +1,26 @@
+/* Torneio ao vivo (regional-live.js) */
+.regional-live .rl-box{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(280px,1fr);border:1px solid #2c4638;background:rgba(6,14,11,.78);margin-top:18px}
+.regional-live .rl-player{position:relative;aspect-ratio:16/9;background:#000}
+.regional-live .rl-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.regional-live .rl-side{display:flex;flex-direction:column;gap:22px;padding:24px 26px;border-left:1px solid #2c4638}
+.regional-live .rl-meta{display:flex;justify-content:space-between;gap:10px;font-size:11px;font-weight:700;letter-spacing:.16em;color:#88a99a}
+.regional-live .rl-label{text-align:center;font-size:12px;font-weight:700;letter-spacing:.26em;color:#e3c657;display:flex;align-items:center;justify-content:center;gap:8px}
+.regional-live .rl-label.is-live{color:#ff5b5b}
+.regional-live .rl-label i{width:9px;height:9px;border-radius:50%;background:#ff5b5b;box-shadow:0 0 0 0 #ff5b5b99;animation:rlPulse 1.6s infinite}
+@keyframes rlPulse{70%{box-shadow:0 0 0 9px #ff5b5b00}100%{box-shadow:0 0 0 0 #ff5b5b00}}
+.regional-live .rl-vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.regional-live .rl-team{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.regional-live .rl-team img,.regional-live .rl-tag{width:84px;height:84px;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+.regional-live .rl-tag{display:grid;place-items:center;border:1px solid #2c4638;font-weight:700}
+.regional-live .rl-team b{font-family:var(--display);font-weight:400;font-size:15px;line-height:1.15;letter-spacing:.02em}
+.regional-live .rl-x{font-family:var(--display);font-size:22px;color:#3ddd91}
+.regional-live .rl-more{border-top:1px solid #2c4638;padding-top:14px;display:flex;flex-direction:column;gap:8px;font-size:13px;color:#d6e7de}
+.regional-live .rl-more small{font-size:10px;font-weight:700;letter-spacing:.2em;color:#88a99a}
+.regional-live .rl-more span{display:inline-block;min-width:52px;color:#3ddd91;font-weight:700}
+.regional-live .rl-more em{font-style:normal;color:#88a99a}
+.regional-live .rl-empty{text-align:center;color:#9cb9ab;margin:0}
+.regional-live .rl-actions{margin-top:auto;display:flex;flex-direction:column;gap:10px}
+.regional-live .rl-actions a{display:block;text-align:center;padding:14px 12px;font-size:12px;font-weight:700;letter-spacing:.18em;text-decoration:none;color:#06110d;background:#3ddd91;border:1px solid #3ddd91;transition:filter .2s}
+.regional-live .rl-actions a:hover{filter:brightness(1.12)}
+.regional-live .rl-actions a.rl-ghost{background:transparent;color:#d6e7de;border-color:#3b5a4c}
+@media (max-width:900px){.regional-live .rl-box{grid-template-columns:1fr}.regional-live .rl-side{border-left:0;border-top:1px solid #2c4638;padding:20px 16px}}

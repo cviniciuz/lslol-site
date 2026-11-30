@@ -1,0 +1,18 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+# configuração real (tem e-mail e IDs da conta) — no GitHub vai o wrangler.example.jsonc
+wrangler.jsonc
+# backups e versões antigas
+bak-*/
+*.bak*
+*bak-*
+*.v1.*
+*.v2.*
+*.v2b.*
+*.v3.*
+home-old-section.css
+nav-plus.bak.js
+# SQL avulso usado para corrigir dados no banco (migrations/ continua no repositório)
+/*.sql

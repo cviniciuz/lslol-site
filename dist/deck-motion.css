@@ -1,0 +1,36 @@
+/* A steady diagonal stream of cards behind the tournament cover. */
+.motion-art.deck-art .motion-orbit,.motion-art.deck-art .motion-trails,.motion-art.deck-art .motion-card{display:none!important}
+.motion-art.deck-art .motion-art-glow{width:105%;height:105%;background:radial-gradient(ellipse,#2f6a8338,transparent 65%)}
+.motion-art.deck-art .motion-portrait{isolation:isolate;animation:deck-float 8s ease-in-out infinite}
+.deck-art .motion-tilt{overflow:visible;isolation:isolate}
+.deck-art .motion-poster-frame{z-index:2;position:relative}
+.deck-flow{position:absolute;inset:0;z-index:0;pointer-events:none;--flight-x:245px;--flight-y:220px}
+.stream-card{position:absolute;left:50%;top:50%;width:116px;height:166px;margin:-83px 0 0 -58px;border:1px solid #669bb5;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);background:linear-gradient(145deg,#1a3a51,#0b1b2c 68%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;opacity:0;animation:card-passage 18s linear infinite;animation-delay:var(--card-delay);will-change:transform,opacity;backface-visibility:hidden;box-shadow:0 18px 36px #0005}
+.stream-card:before{content:'';position:absolute;inset:7px;border:1px solid #8fcde14d;background:repeating-linear-gradient(135deg,transparent,transparent 13px,#8cc4de0b 13px,#8cc4de0b 14px)}
+.stream-card:after{content:'';position:absolute;inset:14px;border:1px solid #79bdd529}
+.stream-card img{width:45px;height:43px;object-fit:contain;mix-blend-mode:screen;opacity:.9}
+.stream-card strong{font:14px/1.2 var(--display);text-align:center;letter-spacing:1px;color:#bedfeb}
+.stream-corner{position:absolute;left:13px;top:13px;font:8px var(--ui);letter-spacing:1px;color:#82afc5}
+.stream-corner.last-corner{left:auto;top:auto;right:13px;bottom:13px;transform:rotate(180deg)}
+.stream-card.red-card{border-color:#af738a;background:linear-gradient(145deg,#452b44,#181b30 68%)}
+.red-card:before{border-color:#d092aa4d}.red-card strong,.red-card .stream-corner{color:#dbb7c8}
+.deck-art .art-caption{bottom:-35px;font-size:8px;letter-spacing:2px}
+.deck-hero .motion-dust{display:none}
+.league-home #chaveamento{margin-top:42px;padding:32px 0 0;border-top:1px solid #314251}
+.bracket-section-heading{margin-bottom:25px}.bracket-section-heading h3{font-size:27px;margin:10px 0 0}
+@keyframes deck-float{0%,100%{transform:translateY(-5px)}50%{transform:translateY(6px)}}
+@keyframes card-passage{
+ 0%{opacity:0;transform:translate3d(calc(var(--flight-x) * -1),var(--flight-y),0) rotate(-24deg) scale(.78)}
+ 12%{opacity:.72}
+ 50%{opacity:.9;transform:translate3d(0,0,0) rotate(-5deg) scale(1)}
+ 88%{opacity:.72}
+ 100%{opacity:0;transform:translate3d(var(--flight-x),calc(var(--flight-y) * -1),0) rotate(15deg) scale(.78)}
+}
+@media(max-width:1100px) and (min-width:801px){.deck-flow{--flight-x:190px;--flight-y:205px}.stream-card{width:100px;height:145px;margin:-72px 0 0 -50px}}
+@media(max-width:800px){
+ .deck-flow{--flight-x:150px;--flight-y:115px}.stream-card{width:72px;height:103px;margin:-51px 0 0 -36px;animation-duration:16s;gap:6px}
+ .stream-card:nth-child(n+5){display:none}.stream-card:nth-child(1){animation-delay:0s}.stream-card:nth-child(2){animation-delay:-4s}.stream-card:nth-child(3){animation-delay:-8s}.stream-card:nth-child(4){animation-delay:-12s}
+ .stream-card img{width:28px;height:27px}.stream-card strong{font-size:9px}.stream-corner{font-size:5px;left:9px;top:9px}.stream-corner.last-corner{right:9px;bottom:9px}.stream-card:before{inset:5px}.stream-card:after{inset:10px}
+ .deck-art .art-caption{bottom:-20px;font-size:6px}.bracket-section-heading h3{font-size:22px}.league-home #chaveamento{margin-top:30px;padding-top:25px}
+}
+@media(prefers-reduced-motion:reduce){.motion-art.deck-art .motion-portrait{animation:none!important}.deck-flow{display:none}}

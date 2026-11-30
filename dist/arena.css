@@ -1,0 +1,267 @@
+/* Arena layout: prizes left, competition center, ranking right. */
+body{background:radial-gradient(ellipse at 50% 16%,#114b414a,transparent 55%),#070e16}.bet-brand>span{font-size:24px;color:#eef9f7;letter-spacing:1.8px}header{height:76px;border-bottom:1px solid #254b44}header nav a{font-size:11px;letter-spacing:1px}header nav{gap:30px}.platform{max-width:1800px;grid-template-columns:240px minmax(0,1fr) 310px;gap:20px;padding:24px 24px 50px}.platform>main{padding:0;max-width:none}.sidebar{padding:0;position:sticky;top:100px;max-height:calc(100vh - 120px);overflow-y:auto;scrollbar-width:thin}.side-navigation{display:grid;gap:4px;padding:15px;background:#102129;border:1px solid #294942;border-radius:14px}.side-navigation>small{font-size:9px;margin-bottom:8px}.side-navigation>a{display:block;padding:11px 9px;border-radius:6px;font-size:11px;color:#a4bcb8}.side-navigation>a:hover,.side-navigation>a.active{color:#8df3dd;background:#23493f;border-left:2px solid #75e9cc}.sidebar .side-note{display:none}.sidebar .prediction-prizes{margin:18px 0 0;padding:18px 15px;border:1px solid #71603b;background:radial-gradient(ellipse at 50% 0,#69552a40,transparent 60%),linear-gradient(145deg,#232d2a,#131e28)}.sidebar .prize-heading h2{font-size:24px;line-height:1.1}.sidebar .prize-heading small{font-size:8px;line-height:1.7;letter-spacing:1px}.sidebar .prize-heading p{font-size:10px;line-height:1.7;margin-bottom:18px}.sidebar .prediction-podium{grid-template-columns:1fr;gap:10px}.sidebar .prediction-award{padding:16px;min-height:110px}.sidebar .prediction-award h3{margin:13px 0 6px;font-size:26px;padding:0}.sidebar .prediction-award.bronze h3{font-size:20px}.sidebar .prediction-award p{font-size:9px;line-height:1.6}.sidebar .prize-note{font-size:9px!important;line-height:1.8}.award-place{font-size:76px}.right-rail{position:sticky;top:100px;align-self:start;min-width:0;max-height:calc(100vh - 120px);overflow-y:auto;scrollbar-width:thin}.right-rail #ranking{margin:0;padding:20px 16px;border:1px solid #356757;border-radius:14px;background:radial-gradient(ellipse at 80% 0,#27755730,transparent 70%),#12242a}.right-rail #ranking h2{font-family:var(--display);font-size:22px;line-height:1.2;margin:0 0 12px;color:#adf3d8}.right-rail #ranking>p{font-size:10px;line-height:1.8;color:#9ab3ac}.right-rail #ranking-list{max-height:350px;overflow:auto;scrollbar-width:thin}.right-rail #ranking-list>p{padding:15px;background:#0c1b23;border-radius:9px;font-size:11px;line-height:1.8;color:#b1c6bd}.right-rail table{table-layout:fixed;font-size:11px}.right-rail th,.right-rail td{padding:12px 3px;overflow-wrap:anywhere}.right-rail th{font-size:8px;color:#90afa6}.right-rail th:nth-child(1){width:12%}.right-rail th:nth-child(2){width:36%}.right-rail th:nth-child(3){width:20%}.right-rail th:nth-child(4){width:14%}.right-rail th:nth-child(5){width:18%}.right-rail tbody tr:nth-child(1) td{color:#f2d486;background:#614d2520}.right-rail tbody tr:nth-child(2) td{color:#d4e3ef}.right-rail tbody tr:nth-child(3) td{color:#c8a782}.right-rail .ticket{position:static;top:auto;margin:18px 0 0}.ticket-mascot{width:105px;height:105px}.ticket-heading{font-size:11px}.traira-hero{min-height:320px;border-radius:18px;background:radial-gradient(ellipse at 80% 40%,#34786470,transparent 65%),linear-gradient(130deg,#1a3534,#101c27)}.traira-hero h1{font-size:clamp(30px,2.7vw,48px);line-height:1.08}.traira-hero p{font-size:12px}.traira-mascot{height:300px;max-width:340px}.mascot-stage{min-height:300px}.schedule-summary{display:inline-block;padding:7px 10px;border:1px solid #56857360;border-radius:6px;color:#bdf3d4!important;font-size:9px!important;margin:16px 0 0!important;background:#0d302c70}.hero-facts{margin-top:12px}.hero-links{gap:16px}.hero-primary{box-shadow:0 5px 22px #47d8ad25;background:linear-gradient(120deg,#a7f5d3,#63dfc7)}.wallet{background:linear-gradient(115deg,#1d463b,#14262d);border-color:#396352;box-shadow:0 8px 30px #0002}.wallet strong{font-size:31px}.wallet>div{padding:21px 16px}.toolbar{margin-top:30px;border-bottom:1px solid #28463e;padding-bottom:18px}.toolbar h2{font-family:var(--display);font-size:26px}.match{position:relative;overflow:hidden;border-radius:13px;scroll-margin-top:100px}.match:before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(#b8f4ce,#399889);opacity:.6}.match-top{line-height:1.6}.team-identity{display:flex;align-items:center;gap:10px;min-width:0}.team-identity>span:last-child{overflow-wrap:anywhere}.team-identity img{width:36px;height:36px;object-fit:contain;flex-shrink:0}.team-shield{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:32px;height:36px;border:1px solid #56756c;border-radius:7px 7px 12px 12px;background:#123d37;color:#86cdb3;font-size:24px}.sides button{align-items:center;padding:17px 12px;gap:8px}.sides b{font-size:22px;flex-shrink:0}.sides button.selected{box-shadow:0 0 0 1px #78e4b4,0 0 20px #6edba615}.play-strip{padding:14px 0}.rules{background:#112129}.match-train{display:flex;align-items:stretch;max-width:1800px;margin:18px auto 0;padding:0 24px;gap:0;min-width:0}.train-heading{display:flex;align-items:center;gap:10px;padding:18px 14px;width:188px;flex-shrink:0;background:linear-gradient(130deg,#214636,#12252c);border:1px solid #3c715a;border-radius:12px 0 0 12px;z-index:1}.train-heading strong{display:block;color:#d8fae5;font-size:13px;letter-spacing:1px}.train-heading small{display:block;font-size:7px;letter-spacing:1px;margin-top:6px;color:#9bbaac}.train-heading button{padding:6px 8px;font-size:12px;margin-left:auto;border-radius:5px;background:#102c26;border-color:#52745b}.train-window{min-width:0;flex:1;overflow:hidden;border:1px solid #325347;border-left:0;border-radius:0 12px 12px 0;background:#0e1e25;mask-image:linear-gradient(90deg,#000 0,#000 96%,transparent 100%)}.train-track{width:max-content;display:flex;animation:confrontos-train 65s linear infinite;will-change:transform}.train-track.is-empty{animation:none;width:auto;display:block}.train-group{display:flex;flex-shrink:0}.train-car{width:275px;flex-shrink:0;padding:15px 20px;border-right:1px solid #2b4c42;display:flex;flex-direction:column;justify-content:center;gap:9px;min-height:94px}.train-car:hover{background:#224039}.train-car small{display:flex;justify-content:space-between;gap:8px;font-size:8px;color:#8aa99f;letter-spacing:.7px}.train-car small span{font-size:7px;letter-spacing:.5px;color:#9bb6b1}.train-car .is-open{color:#8af0bc}.train-car strong{display:flex;align-items:center;gap:9px;font-size:11px;color:#e5f2ee}.train-car i{font-style:normal;color:#79a991;font-weight:400}.train-car>span{font-size:8px;font-weight:400;color:#93aea5}.train-empty{font-size:11px;color:#a4bcb5;padding:20px}.match-train:hover .train-track,.match-train:focus-within .train-track,.match-train.is-paused .train-track,.match-train.page-hidden .train-track{animation-play-state:paused}@keyframes confrontos-train{to{transform:translateX(-50%)}}
+@media(min-width:1600px){.platform{grid-template-columns:255px minmax(0,1fr) 340px;gap:24px}.traira-hero h1{font-size:49px}.traira-mascot{height:350px;max-width:400px}.mascot-stage{min-height:350px}#matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}#matches .match{margin:0}.match-top{flex-wrap:wrap}.sides button{flex-direction:column;align-items:stretch;gap:12px}.sides b{text-align:center}.sides .team-identity{font-size:12px}.train-heading{width:255px}}
+@media(max-width:1200px) and (min-width:901px){.platform{grid-template-columns:190px minmax(0,1fr) 255px;gap:14px;padding:20px 16px}.side-navigation{padding:12px}.sidebar .prize-heading h2{font-size:21px}.traira-hero{padding:24px 20px;grid-template-columns:1fr}.mascot-stage{position:absolute;right:0;top:45px;opacity:.2;width:45%;pointer-events:none}.hero-copy{z-index:2}.mascot-tag{display:none}.traira-hero h1{font-size:35px}.hero-copy p{max-width:350px}.right-rail #ranking{padding:17px 12px}.right-rail table{font-size:10px}.right-rail th{font-size:7px}.wallet strong{font-size:26px}.wallet>div{padding:15px 8px}.wallet small{font-size:8px;letter-spacing:.4px}.sides button{flex-direction:column}.team-identity{font-size:11px;gap:6px}.train-heading{width:180px}}
+@media(max-width:900px){.platform{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;padding:18px 14px}.sidebar{display:contents;max-height:none;overflow:visible}.side-navigation{grid-row:1;display:flex;overflow:auto;gap:7px;padding:9px;border-radius:10px}.side-navigation>small{display:none}.side-navigation>a{white-space:nowrap;flex-shrink:0;font-size:10px;padding:9px}.sidebar .prediction-prizes{grid-row:3;margin:0;max-height:none;padding:20px}.sidebar .prediction-podium{grid-template-columns:repeat(3,minmax(0,1fr))}.sidebar .prize-note{margin:16px 0 0;padding-top:12px}.platform>main{grid-row:2;width:100%;min-width:0}.right-rail{grid-row:4;position:static;max-height:none;overflow:visible;display:grid;grid-template-columns:1fr 1fr;gap:16px}.right-rail .ticket{grid-column:auto;margin:0}.right-rail #ranking{height:fit-content}.traira-hero{grid-template-columns:1.1fr .9fr}.traira-hero h1{font-size:38px}.mascot-stage{min-height:280px}.traira-mascot{height:280px;width:110%;max-width:330px}.match-train{padding:0 14px;margin-top:14px}.train-heading{width:150px;padding:12px}.train-car{width:240px}.sidebar .prize-heading h2{font-size:26px}.right-rail th{font-size:9px}.right-rail table{font-size:12px}.wallet>div{padding:18px 12px}}
+@media(max-width:600px){header{height:auto;min-height:70px;padding:12px 14px}.bet-brand>span{font-size:20px}.match-train{padding:0 12px;margin-top:12px}.train-heading{width:116px;gap:6px;padding:10px 8px}.train-heading .water-dot{display:none}.train-heading strong{font-size:10px}.train-heading small{font-size:6px;letter-spacing:.5px}.train-heading button{font-size:10px;padding:5px 7px}.train-car{width:230px;min-height:84px;padding:12px 14px}.train-car strong{font-size:10px}.train-car>span{font-size:8px}.platform{padding:14px 12px;gap:14px}.traira-hero{grid-template-columns:1fr;padding:24px 20px 18px}.traira-hero h1{font-size:34px}.traira-hero p{font-size:12px}.mascot-stage{min-height:220px;height:220px}.traira-mascot{height:240px;width:250px;max-width:100%}.mascot-tag{font-size:9px;bottom:0}.schedule-summary{margin-top:14px!important}.hero-links{gap:14px;margin-top:18px}.hero-links>a{font-size:9px}.hero-primary{padding:14px}.hero-facts{font-size:8px;gap:12px}.wallet strong{font-size:25px}.wallet>div{padding:15px 8px}.wallet span{font-size:9px}.wallet small{font-size:7px}.toolbar h2{font-size:23px}.toolbar{align-items:center}.tournament-picker select{max-width:160px;font-size:10px}.sides button{flex-direction:row;gap:6px;padding:15px 9px}.sides b{font-size:20px}.team-identity{font-size:11px;gap:6px}.team-identity img{width:25px;height:25px}.team-shield{width:23px;height:28px;font-size:20px}.sidebar .prediction-podium{grid-template-columns:1fr}.sidebar .prediction-award{min-height:100px}.sidebar .prediction-award h3{margin:9px 0 5px}.right-rail{grid-template-columns:1fr}.right-rail #ranking{order:1}.right-rail .ticket{order:0}.right-rail th{font-size:9px}.right-rail table{font-size:12px}.right-rail #ranking-list{max-height:400px}.match-top{font-size:9px;gap:9px}.match-top>span:last-child{padding:5px 8px}.play-strip p{font-size:9px}.rules{padding:18px}.train-empty{font-size:10px}.right-rail .ticket{scroll-margin-top:90px}}
+@media(prefers-reduced-motion:reduce){.train-track{animation:none;transform:none;will-change:auto}.train-window{overflow:auto}.train-group[aria-hidden=true]{display:none}.train-heading button{display:none}.reveal-ready{opacity:1;transform:none}}
+.side-navigation{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:12px}.side-navigation>small,.side-navigation>a.active{grid-column:1/-1}.side-navigation>a{font-size:10px;padding:9px 6px;line-height:1.5}.sidebar,.right-rail{scrollbar-color:#45665b transparent;scrollbar-width:thin}.sidebar::-webkit-scrollbar,.right-rail::-webkit-scrollbar{width:5px}.sidebar::-webkit-scrollbar-thumb,.right-rail::-webkit-scrollbar-thumb{background:#45665b;border-radius:8px}.right-rail #ranking h2{font-family:var(--ui);font-size:16px;font-weight:700;line-height:1.5;letter-spacing:.3px}.right-rail th:first-child{font-size:0}.right-rail th:first-child:after{content:'#';font-size:10px}.sidebar .prediction-award{min-height:100px;padding:14px}.sidebar .prize-heading h2{font-size:22px}.sidebar .prize-heading p{margin-bottom:14px}@media(max-width:900px){.side-navigation{display:flex;padding:9px}.side-navigation>a{padding:9px;font-size:10px}.sidebar .prediction-award{min-height:105px}.right-rail #ranking h2{font-size:18px}}
+
+/* Readable type and generous use of the available screen width. */
+body{font-size:14px;line-height:1.5}
+header{height:68px}
+header nav a,.account,.account button{font-size:13px}
+.bet-brand small{font-size:10px;letter-spacing:1px}
+.platform,.match-train{max-width:2048px;width:100%}
+.platform{grid-template-columns:260px minmax(0,1fr) 330px;padding:20px 28px 50px;gap:20px}
+.match-train{padding:0 28px}
+.side-navigation{padding:12px;gap:4px}
+.side-navigation>small{font-size:11px;color:#bdd5cd;letter-spacing:1px}
+.side-navigation>a{font-size:12px;padding:9px 6px;color:#cfddd9;line-height:1.4}
+.sidebar .prediction-prizes{padding:18px 16px;margin-top:14px}
+.sidebar .prize-heading small{font-size:10px;letter-spacing:.5px}
+.sidebar .prize-heading h2{font-size:24px;line-height:1.2;margin:10px 0}
+.sidebar .prize-heading p{font-size:13px;line-height:1.6;color:#d0dbd8;margin:10px 0 14px}
+.sidebar .prediction-award{padding:14px;min-height:100px}
+.prediction-award small{font-size:11px;letter-spacing:.7px}
+.sidebar .prediction-award h3{font-size:28px;line-height:1.2;margin:8px 0 5px}
+.prediction-award h3 span{font-size:15px}
+.sidebar .prediction-award.bronze h3{font-size:21px}
+.sidebar .prediction-award p{font-size:12px;line-height:1.5;color:#d0d8e3}
+.sidebar .prize-note{font-size:12px!important;line-height:1.65;color:#c0cec9}
+.right-rail #ranking{padding:18px 16px}
+.right-rail #ranking h2{font-size:18px;line-height:1.4}
+.right-rail #ranking>p,.right-rail #ranking-list>p{font-size:13px;line-height:1.6;color:#d1e1dc}
+.right-rail table{font-size:13px}
+.right-rail th,.right-rail td{padding:12px 4px}
+.right-rail th{font-size:11px;color:#c0d6cd;letter-spacing:0}
+.right-rail th:first-child:after{font-size:12px}
+.right-rail th:nth-child(1){width:8%}
+.right-rail th:nth-child(2){width:32%}
+.right-rail th:nth-child(3),.right-rail th:nth-child(4),.right-rail th:nth-child(5){width:20%}
+.right-rail #ranking-list{max-height:440px}
+.ticket-heading{font-size:12px;padding:16px}
+#empty-ticket{padding:16px}
+#empty-ticket h3{font-size:18px;line-height:1.4}
+#empty-ticket p{font-size:13px;line-height:1.6;color:#d0dedb}
+.ticket-footer{font-size:12px;padding:16px}
+.ticket-footer span{font-size:12px;line-height:1.6;color:#bed0ca}
+#slip{padding:24px 20px}
+#slip small{font-size:12px;letter-spacing:.7px}
+#slip label,#slip p,#limit-note{font-size:15px!important;line-height:1.7}
+.actions button[type=button]{font-size:14px}
+.traira-hero{padding:26px 28px;gap:20px;min-height:320px}
+.traira-hero h1{font-size:42px;margin:16px 0}
+.mascot-stage{min-height:280px}
+.traira-mascot{height:280px;max-width:340px}
+.hero-eyebrow{font-size:11px;letter-spacing:1px}
+.traira-hero p{font-size:14px;line-height:1.65;max-width:520px;color:#d3e0dd}
+.hero-links{margin-top:18px}
+.hero-links>a{font-size:12px;letter-spacing:0}
+.hero-primary{padding:13px 16px}
+.schedule-summary{font-size:12px!important;padding:6px 10px;margin-top:12px!important}
+.hero-facts{font-size:11px;gap:16px;color:#c2d7cf;margin-top:10px}
+.mascot-tag span{font-size:10px;letter-spacing:1px}
+.mascot-tag strong{font-size:15px}
+.play-strip{gap:12px;padding:12px 0}
+.play-strip>span,.play-strip a{font-size:11px;letter-spacing:.4px}
+.play-strip p{font-size:12px;line-height:1.6;color:#c1d3cf}
+.wallet>div{padding:16px}
+.wallet small{font-size:11px;letter-spacing:.8px;color:#bcd6ce}
+.wallet strong{font-size:30px;line-height:1.2;margin:6px 0}
+.wallet span{font-size:12px;color:#c4d7d0}
+.toolbar{margin-top:24px;padding-bottom:12px}
+.toolbar h2{font-size:27px}
+.tournament-picker{font-size:14px;color:#c4d7d0}
+.tournament-picker select{font:inherit;padding:12px;max-width:280px;min-height:46px}
+#source,#competition-note{font-size:14px;line-height:1.7;color:#bbcec8}
+.match{padding:20px}
+.match-top{font-size:13px;color:#d0dfda;gap:12px}
+.match-top>span:last-child{font-size:12px;padding:8px 11px}
+.market-label{font-size:12px;letter-spacing:.7px;color:#bfd3cb}
+.sides button,.sides .team-identity{font-size:14px;line-height:1.5}
+.sides button{padding:15px 12px}
+.sides b{font-size:23px}
+.sides button:disabled{opacity:1;color:#bccac7;background:#162a30;border-color:#354f51}
+.team-identity img{width:40px;height:40px}
+.sim button{font-size:13px;padding:10px}
+main>section>h2,.rules h2{font-size:26px}
+.entry{font-size:16px;line-height:1.7}
+.entry span{font-size:14px;color:#c0d0ce}
+#history>p{font-size:15px;color:#c4d7d0}
+.rules{padding:28px}
+.rules p,.prediction-regulation details p,.prediction-regulation li{font-size:15px;line-height:1.85;color:#cbd9d6}
+.prediction-regulation summary{font-size:17px;line-height:1.6}
+.regulation-version{font-size:12px!important}
+#auth-form label,#auth-form p,#recovery-form label,#recovery-form p,#forgot-password{font-size:15px;line-height:1.7}
+.train-heading{width:260px;padding:14px 16px}
+.train-heading strong{font-size:14px}
+.train-heading small{font-size:10px;letter-spacing:.5px}
+.train-heading button{font-size:14px;padding:6px 10px;min-width:36px;min-height:36px}
+.train-car{width:310px;min-height:98px;padding:12px 18px;gap:7px}
+.train-car small{font-size:11px;letter-spacing:0;color:#bbd3c8}
+.train-car small span{font-size:10px;letter-spacing:0}
+.train-car strong{font-size:14px;line-height:1.4}
+.train-car>span{font-size:11px;line-height:1.5;color:#c4d8cf}
+.train-empty{font-size:15px}
+@media(min-width:1600px){
+ .platform{grid-template-columns:280px minmax(0,1fr) 340px;gap:22px}
+ .train-heading{width:280px}
+ #matches{display:block}
+ #matches .match{margin-bottom:18px}
+ .sides button{flex-direction:row;align-items:center}
+ .sides .team-identity{font-size:15px}
+}
+@media(min-width:1800px){
+ #matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+ #matches .match{margin:0}
+ .sides button{flex-direction:column;align-items:stretch}
+ .sides b{text-align:center}
+}
+@media(min-width:901px) and (max-width:1450px){
+ .platform{grid-template-columns:250px minmax(0,1fr) 310px;gap:18px;padding:22px 20px}
+ .traira-hero{grid-template-columns:1fr;padding:26px 24px;min-height:350px}
+ .traira-hero h1{font-size:36px}
+ .mascot-stage{position:absolute;right:0;top:55px;opacity:.15;width:50%;pointer-events:none}
+ .mascot-tag{display:none}
+ .side-navigation{grid-template-columns:1fr}
+ .train-heading{width:250px}
+ .sidebar .prize-heading h2{font-size:24px}
+ .right-rail #ranking{padding:18px 16px}
+ .sides button{flex-direction:column}
+}
+@media(min-width:901px) and (max-width:1150px){
+ .platform{grid-template-columns:240px minmax(0,1fr)}
+ .sidebar{grid-row:1/3}
+ .right-rail{grid-column:2;position:static;max-height:none;overflow:visible;display:grid;grid-template-columns:1fr}
+ .right-rail .ticket{margin:18px 0 0}
+ .wallet>div{padding:20px 12px}
+}
+@media(max-width:900px){
+ .platform{grid-template-columns:minmax(0,1fr);padding:20px 18px;gap:20px}
+ .side-navigation{padding:12px;gap:8px}
+ .side-navigation>a{font-size:13px;padding:9px}
+ .sidebar .prediction-prizes{padding:24px}
+ .sidebar .prediction-award{padding:18px}
+ .sidebar .prediction-podium{grid-template-columns:1fr}
+ .match-train{padding:0 18px}
+ .train-heading{width:170px;padding:14px 12px}
+ .train-heading strong{font-size:15px}
+ .train-heading small{font-size:10px}
+ .train-car{width:290px;min-height:98px;padding:12px 16px}
+ .right-rail table{font-size:14px}
+ .right-rail th{font-size:12px}
+ .traira-hero{padding:24px;gap:12px}
+ .wallet>div{padding:16px 12px}
+}
+@media(max-width:600px){
+ .platform{padding:16px 12px}
+ .bet-brand>span{font-size:23px}
+ .bet-brand small{font-size:9px;letter-spacing:.7px}
+ .account button{font-size:13px;padding:10px 12px}
+ .match-train{padding:0 12px}
+ .train-heading{width:135px;padding:12px 9px;flex-wrap:wrap;gap:6px}
+ .train-heading strong{font-size:14px}
+ .train-heading small{font-size:10px}
+ .train-heading button{margin-left:0;min-width:36px;min-height:36px;padding:5px 9px;font-size:14px}
+ .train-car{width:285px}
+ .train-car strong{font-size:15px}
+ .train-car>span{font-size:12px}
+ .hero-eyebrow{font-size:11px}
+ .traira-hero h1{font-size:32px}
+ .traira-hero p{font-size:15px}
+ .hero-links>a{font-size:12px}
+ .hero-facts{font-size:12px}
+ .play-strip>span,.play-strip a{font-size:12px}
+ .play-strip p{font-size:14px}
+ .wallet>div{padding:15px 10px}
+ .wallet small{font-size:11px;letter-spacing:.3px}
+ .wallet strong{font-size:28px}
+ .wallet span{font-size:12px}
+ .toolbar{flex-wrap:wrap;align-items:flex-start}
+ .toolbar h2{font-size:28px;margin:12px 0}
+ .tournament-picker{font-size:13px}
+ .tournament-picker select{max-width:190px;font-size:14px}
+ .match{padding:18px}
+ .match-top{font-size:14px}
+ .match-top>span:last-child{font-size:12px}
+ .sides button{flex-direction:column;align-items:center;padding:16px 10px}
+ .sides .team-identity{font-size:15px;gap:7px}
+ .team-identity img{width:32px;height:32px}
+ .sides b{font-size:25px}
+ .sidebar .prize-heading h2{font-size:25px}
+ .right-rail #ranking h2{font-size:20px}
+ .right-rail #ranking-list th{font-size:12px}
+ .right-rail #ranking-list td{font-size:14px}
+ .rules{padding:22px 18px}
+}
+
+.volume-note{font-size:12px;color:#b5d4c8;line-height:1.6;margin:12px 0 0}
+
+/* Clear account entry and compact, prominent prices. */
+header{display:grid;grid-template-columns:1fr auto 1fr;grid-template-areas:'brand account nav';gap:20px}
+.bet-brand{grid-area:brand;justify-self:start}
+header nav{grid-area:nav;justify-self:end}
+.account{grid-area:account;justify-self:center;justify-content:center;max-width:none}
+#login-open{background:linear-gradient(120deg,#adf5d4,#66dfcc);color:#082d29;border:1px solid #adf5d4;font-weight:800;font-size:14px;min-height:46px;padding:10px 24px;box-shadow:0 0 22px #64ead62b;letter-spacing:.3px}
+#login-open span{font:inherit;color:inherit;margin-left:12px}
+#login-open:hover,.signup-cta:hover{background:#c7ffe9;box-shadow:0 0 26px #64ead645}
+.signup-cta{display:block;width:fit-content;background:linear-gradient(115deg,#f3d590,#efbf66);color:#32240b;border:1px solid #ffdfa1;border-radius:9px;padding:10px 18px;margin-top:18px;font-size:14px;font-weight:800;line-height:1.5;box-shadow:0 6px 22px #d5a84c24;text-align:left}
+.signup-cta span{display:block;font-size:12px;font-weight:500;letter-spacing:0}
+.signup-cta[hidden]{display:none}
+.hero-links{margin-top:14px}
+.traira-hero{min-height:0;padding:22px 26px}
+.traira-hero h1{font-size:38px;margin:12px 0}
+.traira-hero p{margin:10px 0}
+.mascot-stage{min-height:260px}
+.traira-mascot{height:270px}
+#auth-form .actions{display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;gap:12px}
+#auth-submit,#auth-toggle{width:100%;min-height:48px;font-size:15px;font-weight:700}
+#auth-toggle{background:linear-gradient(115deg,#f3d590,#efbf66);border:1px solid #ffdda0;color:#32240b;box-shadow:0 4px 18px #dfb05f20}
+#auth-form.is-register #auth-toggle{background:#132a31;border-color:#4b756c;color:#d4e7df;box-shadow:none}
+#auth-form label{margin-top:12px}
+#auth-form input{margin-top:6px;padding:12px}
+#auth-form>p{font-size:14px;line-height:1.6}
+#registration-note{padding:10px 12px;border:1px solid #e8c97b70;border-radius:7px;background:#e8c97b0d;color:#f2d590}
+.ranking-picker{display:block;font-size:12px;color:#bdd6cc;margin:10px 0}
+.ranking-picker select{display:block;width:100%;margin-top:5px;min-height:42px;border:1px solid #487263;border-radius:7px;background:#10262b;color:#e4f5ed;font:inherit;font-size:14px;padding:8px 10px}
+.right-rail #ranking{padding:16px}
+.right-rail #ranking>p{font-size:12px;margin:10px 0}
+.match{padding:14px 16px;margin-bottom:12px}
+.match-open{border-color:#4d927e;background:radial-gradient(ellipse at 10% 0,#29644840,transparent 70%),#14272d}
+.match-open:before{opacity:1;background:#86edc3}
+.match-top{font-size:12px;gap:8px;align-items:center}
+.match-top>span:last-child{font-size:10px;letter-spacing:.3px;padding:5px 9px;flex-shrink:0}
+.match-open .match-top>span:last-child{background:#a3efc5;color:#143529;font-weight:800;border-radius:5px}
+.market-label{margin-top:10px;font-size:11px;letter-spacing:.2px}
+.sides{margin:10px 0 0;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);gap:8px}
+.sides button{flex-direction:row;align-items:center;gap:10px;padding:12px;min-height:82px;min-width:0;background:linear-gradient(130deg,#223f43,#1b333b);border:1px solid #527c73}
+.sides .team-identity{font-size:13px;line-height:1.35;gap:8px}
+.team-identity img{width:32px;height:32px}
+.sides b{font-size:28px;line-height:1.1;color:#b2f7d5;text-align:right;letter-spacing:-.6px;white-space:nowrap}
+.sides b small{display:block;font-size:9px;line-height:1.4;letter-spacing:.5px;color:#c0d8ca;font-weight:500;margin-bottom:4px}
+.match-open .sides button{border-color:#74bca0;box-shadow:inset 0 1px #c2ffe914}
+.sides button:hover:enabled,.sides button.selected{background:linear-gradient(125deg,#305f50,#265246);border-color:#bcfddd;box-shadow:0 0 0 1px #91e3bb40}
+.sides button.selected b{color:#fff}
+.sides button:disabled b{color:#a2b7af}
+.volume-note{font-size:11px;line-height:1.5;margin:10px 0 0;color:#b5cdc2}
+#matches{scroll-margin-top:84px}
+@media(max-width:900px){#matches,.match{scroll-margin-top:142px}}
+@media(min-width:1800px){#matches{gap:12px}.sides button{flex-direction:column;align-items:stretch;gap:8px;min-height:100px}.sides b{text-align:center}.sides b small{display:inline;margin-right:8px}}
+@media(min-width:901px) and (max-width:1450px){.traira-hero{min-height:0}.sides button{flex-direction:column;align-items:stretch}.sides b{text-align:center}}
+@media(max-width:900px){header{grid-template-columns:1fr auto;grid-template-areas:'brand nav' 'account account';height:auto;padding:10px 14px;gap:8px}header nav{display:flex;gap:14px}header nav a{font-size:11px}.account{width:100%;flex-wrap:wrap}.account span{flex-basis:auto;text-align:center}.account button{font-size:12px}#login-open{min-height:44px;width:min(360px,100%);padding:9px 16px}.traira-hero h1{font-size:34px}.sides button{flex-direction:row}.sides b{font-size:27px}.sides .team-identity{font-size:13px}.right-rail #ranking h2{font-size:18px}}
+@media(max-width:600px){.traira-hero{padding:20px;gap:4px}.traira-hero h1{font-size:30px}.traira-hero p{font-size:14px}.mascot-stage{height:180px;min-height:180px}.traira-mascot{height:195px;width:210px}.mascot-tag{padding:8px 10px}.mascot-tag strong{font-size:12px}.signup-cta{width:100%;text-align:center}.hero-links>a{font-size:11px}.match{padding:12px}.match-top{flex-wrap:wrap;font-size:11px}.sides button{flex-direction:column;align-items:stretch;padding:10px;gap:8px;min-height:96px}.sides .team-identity{font-size:12px;gap:6px}.team-identity img{width:26px;height:26px}.sides b{text-align:center;font-size:28px}.sides b small{display:inline;margin-right:6px;font-size:8px}.volume-note{font-size:11px}.wallet>div{padding:12px 8px}.wallet strong{font-size:26px}}
+
+.cashout-button{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:12px;min-height:44px;background:linear-gradient(110deg,#f0d28a,#e8ba60);border:1px solid #fce3a8;color:#30230a;font-size:12px;font-weight:800;box-shadow:0 4px 14px #d7aa481f}
+.cashout-button:hover{background:#ffe2a0;border-color:#ffe9b9}
+.cashout-button b{font-size:16px}
+#cashout-dialog{width:min(460px,92vw);padding:24px}
+#cashout-dialog h2{font-size:25px}
+#cashout-form>p{font-size:14px;line-height:1.7;color:#c8dcd3}
+#cashout-form>small{font-size:10px;letter-spacing:1px;color:#bed8ca}
+#cashout-value{display:block;margin:8px 0 16px;font-size:30px;line-height:1.2;color:#f1d28a}
+#cashout-form .actions{display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;gap:10px;margin-top:20px}
+#cashout-form .actions button{min-height:46px;font-size:14px}
+#cashout-confirm{background:linear-gradient(115deg,#f2d38a,#e9bb61);color:#30230a;border-color:#fce0a4;font-weight:800}
+#cashout-error{color:#ffaaa6!important}
+@media(max-width:600px){.entry{font-size:14px;flex-direction:column;gap:10px}.entry>div:last-child{width:100%}.cashout-button{width:100%}#history{scroll-margin-top:142px}}

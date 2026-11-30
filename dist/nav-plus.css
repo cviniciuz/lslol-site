@@ -1,0 +1,86 @@
+/* navegação reforçada: acesso rápido, menu e barra do celular */
+.np-hub{margin:0;padding:14px 5% 16px;background:linear-gradient(180deg,#0d2019,#08110f);border-bottom:1px solid #263e32}
+.np-hub-head{display:flex;align-items:baseline;gap:12px;margin-bottom:10px}
+.np-hub-head b{font-family:var(--display,Bimazone,sans-serif);font-weight:400;font-size:16px;letter-spacing:1px;color:#46d68c}
+.np-hub-head span{font-size:12px;color:#9fbcad;letter-spacing:.5px}
+.np-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.np-tile{display:flex;align-items:center;gap:10px;min-width:0;padding:12px;background:#0e1e1a;border:1px solid #2c4638;color:#eef6f1;text-decoration:none;transition:border-color .15s,background .15s,transform .15s}
+.np-tile:hover,.np-tile:focus-visible{border-color:#46d68c;background:#143026;transform:translateY(-2px);outline:none}
+.np-tile:focus-visible{box-shadow:0 0 0 2px #46d68c}
+.np-ic{flex:0 0 auto;width:42px;height:42px;display:grid;place-items:center;line-height:1;color:#5df0a8;background:linear-gradient(150deg,#1f4b39,#0d241c);border:1px solid #46d68c80;box-shadow:inset 0 0 12px #46d68c22;transition:background .15s,color .15s,border-color .15s}
+.np-ic svg{width:24px;height:24px;display:block}
+.np-tile:hover .np-ic,.np-tile:focus-visible .np-ic{background:#46d68c;color:#06140e;border-color:#46d68c}
+.np-tx{display:flex;flex-direction:column;gap:3px;min-width:0}
+.np-tx b{font-family:var(--display,Bimazone,sans-serif);font-weight:400;font-size:15px;letter-spacing:.5px;white-space:nowrap}
+.np-tx small{font-size:11px;color:#9fbcad;line-height:1.25}
+.np-palpites{border-color:#e3c65788}
+.np-palpites .np-ic{color:#ffd25a;background:linear-gradient(150deg,#4a3d12,#221b07);border-color:#e3c657a0;box-shadow:inset 0 0 12px #e3c65722}
+.np-palpites:hover .np-ic,.np-palpites:focus-visible .np-ic{background:#e3c657;color:#1a1503;border-color:#e3c657}
+.np-palpites b{color:#ffd25a}
+.np-menu-btn{display:none;align-items:center;gap:8px;padding:11px 14px;background:#193c2e;border:1px solid #85c6a4;color:#e6f3e8;font-weight:700;font-size:12px;line-height:1;letter-spacing:1.5px;cursor:pointer}
+.np-menu-btn span{display:grid}.np-menu-btn svg{width:18px;height:18px;display:block}
+.np-sheet{position:fixed;inset:0;z-index:300;background:#030807e6;display:flex;justify-content:flex-end;backdrop-filter:blur(4px)}
+.np-sheet[hidden]{display:none}
+.np-sheet-box{width:min(440px,100%);height:100%;overflow:auto;background:#08110f;border-left:1px solid #2c4638;padding:18px 16px 28px}
+.np-sheet-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.np-sheet-head b{font-family:var(--display,Bimazone,sans-serif);font-weight:400;font-size:26px;letter-spacing:1px;color:#46d68c}
+.np-close{padding:12px 14px;background:#0e1e1a;border:1px solid #2c4638;color:#eef6f1;font-weight:700;font-size:12px;line-height:1;letter-spacing:1.5px;cursor:pointer}
+.np-close:focus-visible,.np-menu-btn:focus-visible{outline:2px solid #46d68c;outline-offset:2px}
+.np-list{display:flex;flex-direction:column;gap:8px}
+.np-list .np-tile{padding:14px}
+.np-list .np-tx b{font-size:18px}
+.np-list .np-tx small{font-size:13px}
+html.np-lock{overflow:hidden}
+/* menu do topo mais legível no computador */
+@media(min-width:1051px){.regional-home header nav{font-size:12.5px;gap:22px}.regional-home header nav a:before{font-size:9px}}
+@media(min-width:1500px){.regional-home header nav{font-size:14px;gap:30px}}
+@media(max-width:1699px){.np-grid .np-tx small{display:none}.np-grid .np-tile{padding:10px;gap:9px}.np-grid .np-tx b{font-size:14px}}
+@media(max-width:1180px){.np-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:800px){
+ .np-menu-btn{display:inline-flex}
+ header .small-button{display:none}
+ .np-hub{padding:12px 10px 14px}
+ .np-hub-head b{font-size:14px}
+ .np-grid{gap:6px}
+ .np-grid .np-tile{flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:10px 2px;text-align:center}
+ .np-grid .np-ic{width:38px;height:38px}
+ .np-grid .np-ic svg{width:22px;height:22px}
+ .np-grid .np-tx b{font-size:11px;letter-spacing:.2px}
+ .np-grid .np-tx small{display:none}
+ .bottom-nav.np-bottom a{font-size:10px;gap:5px;letter-spacing:.3px;color:#cfe3d8;font-weight:700}
+ .bottom-nav.np-bottom a span{display:grid}
+ .bottom-nav.np-bottom a span svg{width:23px;height:23px;display:block}
+ .bottom-nav.np-bottom .np-more span{color:#fff}
+}
+@media(prefers-reduced-motion:reduce){.np-tile{transition:none}.np-tile:hover{transform:none}}
+/* página inicial: o acesso rápido substitui a barra de links do topo */
+@media(min-width:1051px){.regional-home header nav{display:none}}
+.np-grid .np-tile{position:relative}
+.np-grid .np-tile.has-news:after,.np-grid .np-palpites:after{content:'';position:absolute;top:8px;right:8px;width:9px;height:9px;border-radius:50%;background:#ff5a5a;animation:palpites-dot 1.6s ease-out infinite}
+.np-grid .np-palpites{border-color:#ffd25a80;background:linear-gradient(110deg,#ffd25a14,#0e1e1a 60%)}
+.np-grid .np-palpites .np-ic{color:#ffd25a;border-color:#ffd25a80}
+.np-grid .np-palpites b{color:#ffd25a}
+.np-grid .np-palpites:hover{border-color:#ffd25a}
+.np-grid .np-palpites:hover .np-ic{background:#ffd25a;color:#1a1503;border-color:#ffd25a}
+@media(prefers-reduced-motion:reduce){.np-grid .np-tile:after{animation:none!important}}
+@media(min-width:1051px){.regional-home .np-menu-btn{display:inline-flex;margin-left:12px}}
+
+/* barra unificada (computador, página inicial) */
+.np-unified header{gap:18px}
+.np-unified header #header-register,.np-unified .ticker{display:none}
+.np-unified header .np-hub{flex:1;min-width:0;margin:0;padding:0;background:none;border:0;display:flex;justify-content:center}
+.np-unified header .np-hub-head{display:none}
+.np-unified header .np-grid{flex:1;max-width:1500px;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
+.np-unified header .np-grid .np-tile{padding:7px 9px;gap:8px}
+.np-unified header .np-grid .np-tx small{display:none}
+.np-unified header .np-grid .np-tx b{font-size:13px;white-space:nowrap}
+.np-unified header .np-grid .np-ic{width:32px;height:32px}
+.np-unified header .np-grid .np-ic svg{width:19px;height:19px}
+.np-unified header .np-grid .np-tile.has-news:after,.np-unified header .np-grid .np-palpites:after{top:4px;right:4px;width:7px;height:7px}
+.np-unified header .np-menu-btn{margin-left:0;flex:none}
+@media(max-width:1599px){.np-unified header .np-grid .np-ic{display:none}.np-unified header .np-grid .np-tile{justify-content:center}}
+@media(max-width:1300px){.np-unified header .np-grid .np-tile{padding:7px 4px}.np-unified header .np-grid .np-tx b{font-size:12px;letter-spacing:0}.np-unified header{gap:12px}}
+
+/* acesso rápido com 9 botões (Cartinhas, 27/11) */
+.np-hub .np-grid{grid-template-columns:repeat(9,minmax(0,1fr))!important}
+@media(max-width:1050px){.np-hub .np-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}

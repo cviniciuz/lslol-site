@@ -1,0 +1,29 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lslol-sobral88",
+  "account_id": "SEU_ACCOUNT_ID",
+  "main": "src/worker.js",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "lslol.com.br", "custom_domain": true },
+    { "pattern": "www.lslol.com.br", "custom_domain": true }
+  ],
+  "compatibility_date": "2026-10-06",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/jogador/*", "/time/*", "/comparar/*", "/og/*", "/admin", "/admin/*", "/admin.html", "/admin-*", "/", "/index", "/index.html", "/campeonato", "/campeonato/", "/campeonato.html"],
+    "not_found_handling": "none"
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "lslol",
+    "database_id": "SEU_DATABASE_ID",
+    "migrations_dir": "migrations"
+  }],
+  "vars": {
+    "ACCESS_TEAM_DOMAIN": "SEU-TIME.cloudflareaccess.com",
+    "ACCESS_AUD": "SEU_ACCESS_AUD",
+    "ADMIN_EMAILS": "admin@exemplo.com"
+  }
+}

@@ -1,0 +1,16 @@
+/* Logo das seções LSLOL WIKI / LSLOL STATS */
+.bl{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink,#eef6f1)}
+.bl-em{position:relative;width:56px;height:56px;flex:0 0 auto;display:grid;place-items:center}
+.bl-em::before{content:'';position:absolute;inset:-6px;border-radius:50%;background:radial-gradient(circle,var(--bl-c) 0%,transparent 62%);filter:blur(10px);opacity:.35;transition:opacity .25s}
+.bl-em img{position:relative;width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 2px 6px #0008)}
+.bl:hover .bl-em::before{opacity:.6}
+.bl-sep{width:2px;height:44px;background:linear-gradient(180deg,transparent,var(--gold,#e3c657),transparent);flex:0 0 auto}
+.bl-tx{display:flex;flex-direction:column;line-height:1;gap:5px}
+.bl-tx b{font-family:var(--display,Impact);font-weight:400;font-size:28px;letter-spacing:3px;color:#fff;text-shadow:0 2px 0 #0006}
+.bl-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 14px 4px 10px;font-family:var(--display,Impact);font-size:16px;letter-spacing:4px;color:#07110e;background:linear-gradient(135deg,var(--bl-c),var(--bl-c2));clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);box-shadow:0 0 14px var(--bl-c)55}
+.bl-tag svg{width:16px;height:16px;flex:0 0 auto}
+.bl-wiki{--bl-c:#e3c657;--bl-c2:#f5e08a}
+.bl-stats{--bl-c:#46d68c;--bl-c2:#9cf2c4}
+.bl-tier{--bl-c:#7cc9f2;--bl-c2:#c3e8fb}
+.bl-bet{--bl-c:#f0b84a;--bl-c2:#ffe0a0}
+@media (max-width:520px){.bl{gap:9px}.bl-em,.bl-em img{width:42px;height:42px}.bl-tx b{font-size:21px}.bl-tag{font-size:12px;padding:3px 10px 3px 8px}.bl-sep{height:34px}}

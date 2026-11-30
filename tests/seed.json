@@ -1,0 +1,224 @@
+{
+  "tournaments": {
+    "aram-cartinha-2026": {
+      "name": "LSLOL ARAM Cartinha 2026",
+      "events": [
+        {
+          "date": "2026-10-17",
+          "label": "Quartas de final",
+          "stage": "quarters"
+        },
+        {
+          "date": "2026-10-18",
+          "label": "Quartas de final",
+          "stage": "quarters"
+        },
+        {
+          "date": "2026-10-25",
+          "label": "Semifinais",
+          "stage": "semis"
+        },
+        {
+          "date": "2026-10-26",
+          "label": "Grande Final",
+          "stage": "final"
+        }
+      ],
+      "title": "ARAM CARTINHA",
+      "subtitle": "ARAM, estratégia e caos em um formato diferente.",
+      "game": "League of Legends — ARAM",
+      "status": "Em breve",
+      "datesLabel": "17 • 18 • 25 • 26 OUT",
+      "about": "O ARAM da comunidade ganhou uma nova jogada. As cartinhas da LSLOL adicionam regras, efeitos e condições especiais aos confrontos — com organização, séries e disputa pelo título.",
+      "cardNote": "A lista oficial, a quantidade por equipe e o procedimento de sorteio e uso serão divulgados pela LSLOL antes do início do torneio.",
+      "year": 2026,
+      "maxTeams": 8,
+      "image": "assets/aram.png",
+      "regulation": "assets/regulamento-aram-2026.docx",
+      "registration": {
+        "open": false,
+        "url": null
+      },
+      "stages": [
+        {
+          "id": "quarters",
+          "name": "Quartas de final",
+          "dateLabel": "17 e 18 OUT",
+          "format": "MD3",
+          "wins": 2
+        },
+        {
+          "id": "semis",
+          "name": "Semifinais",
+          "dateLabel": "25 OUT",
+          "format": "MD3",
+          "wins": 2
+        },
+        {
+          "id": "final",
+          "name": "Grande Final",
+          "dateLabel": "26 OUT",
+          "format": "MD5",
+          "wins": 3
+        }
+      ],
+      "teams": [],
+      "matches": [
+        {
+          "id": "q1",
+          "stage": "quarters",
+          "teamA": null,
+          "teamB": null,
+          "scoreA": null,
+          "scoreB": null,
+          "date": null,
+          "time": null,
+          "status": "scheduled",
+          "next": "s1",
+          "stream": null
+        },
+        {
+          "id": "q2",
+          "stage": "quarters",
+          "teamA": null,
+          "teamB": null,
+          "scoreA": null,
+          "scoreB": null,
+          "date": null,
+          "time": null,
+          "status": "scheduled",
+          "next": "s1",
+          "stream": null
+        },
+        {
+          "id": "q3",
+          "stage": "quarters",
+          "teamA": null,
+          "teamB": null,
+          "scoreA": null,
+          "scoreB": null,
+          "date": null,
+          "time": null,
+          "status": "scheduled",
+          "next": "s2",
+          "stream": null
+        },
+        {
+          "id": "q4",
+          "stage": "quarters",
+          "teamA": null,
+          "teamB": null,
+          "scoreA": null,
+          "scoreB": null,
+          "date": null,
+          "time": null,
+          "status": "scheduled",
+          "next": "s2",
+          "stream": null
+        },
+        {
+          "id": "s1",
+          "stage": "semis",
+          "teamA": null,
+          "teamB": null,
+          "scoreA": null,
+          "scoreB": null,
+          "date": "2026-10-25",
+          "time": null,
+          "status": "scheduled",
+          "next": "f1",
+          "stream": null
+        },
+        {
+          "id": "s2",
+          "stage": "semis",
+          "teamA": null,
+          "teamB": null,
+          "scoreA": null,
+          "scoreB": null,
+          "date": "2026-10-25",
+          "time": null,
+          "status": "scheduled",
+          "next": "f1",
+          "stream": null
+        },
+        {
+          "id": "f1",
+          "stage": "final",
+          "teamA": null,
+          "teamB": null,
+          "scoreA": null,
+          "scoreB": null,
+          "date": "2026-10-26",
+          "time": null,
+          "status": "scheduled",
+          "next": null,
+          "stream": null
+        }
+      ],
+      "cards": [],
+      "prizes": [
+        {
+          "place": 1,
+          "label": "Campeão",
+          "value": null
+        },
+        {
+          "place": 2,
+          "label": "Vice-campeão",
+          "value": null
+        },
+        {
+          "place": 3,
+          "label": "3º lugar",
+          "value": null
+        }
+      ],
+      "rules": [
+        "Partidas online no Howling Abyss, em modo ARAM.",
+        "Cinco titulares; reservas conforme o formulário oficial.",
+        "Tolerância máxima de 15 minutos para comparecimento.",
+        "Somente jogadores inscritos podem disputar as partidas.",
+        "Cartinhas válidas devem ser cumpridas integralmente."
+      ],
+      "participation": [
+        {
+          "title": "MONTE SUA EQUIPE",
+          "description": "Reúna cinco titulares. Cadastre reservas conforme o formulário oficial do campeonato."
+        },
+        {
+          "title": "CONHEÇA AS REGRAS",
+          "description": "Leia o regulamento e acompanhe a divulgação das cartinhas e das condições de uso."
+        },
+        {
+          "title": "INSCREVA O TIME",
+          "description": "Envie a inscrição pelo canal oficial assim que o link for divulgado pela LSLOL."
+        },
+        {
+          "title": "PREPARE-SE PARA JOGAR",
+          "description": "Após a confirmação, acompanhe o chaveamento e esteja disponível no horário do confronto."
+        }
+      ],
+      "stream": {
+        "url": null,
+        "embed": null
+      }
+    },
+    "regional-ceara-2026": {
+      "name": "LSLOL Regional Ceará 2026",
+      "events": [
+        {
+          "date": "2026-11-07",
+          "label": "Início do Regional Ceará"
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Encerramento do Regional Ceará"
+        }
+      ]
+    }
+  },
+  "league": {
+    "partners": []
+  }
+}

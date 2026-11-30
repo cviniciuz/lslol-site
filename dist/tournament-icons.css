@@ -1,0 +1,7 @@
+.competition-icon .tournament-emblem{display:block;width:100%;height:100%;object-fit:contain}
+.tournament-tile>.competition-icon{width:112px;height:112px;filter:drop-shadow(0 0 16px #70b5e82b)}
+.tournament-tile>.regional-icon{filter:drop-shadow(0 0 14px #c1e3f52b)}
+.day-icons .competition-icon{width:28px;height:28px}
+.tournament-tabs button .competition-icon{width:25px;height:25px}
+.hero-tournament-icon{width:28px;height:28px;vertical-align:middle;margin-right:8px}
+@media(max-width:800px){.tournament-tile>.competition-icon{width:82px;height:82px}.day-icons .competition-icon{width:20px;height:20px}.tournament-tabs button .competition-icon{width:23px;height:23px}}
