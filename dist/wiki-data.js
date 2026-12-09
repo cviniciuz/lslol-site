@@ -192,7 +192,7 @@ window.LSLOL_WIKI = {
    rosters:{
     'arcadia':[{n:'ByARC Valhir',r:'Topo'},{n:'ByARC OLiee',r:'Selva'},{n:'ByARC zuoeni',r:'Topo'},{n:'ByARC Any',r:'Atirador'},{n:'ByARC Haze SK',r:'Suporte'},{n:'Feudalismo',r:'Meio'}],
     'sm5':['SM5 Russo','SM5 Neybyu','SM5 Night Night','SM5 Spirt','SM5 Dusk'],
-    'spite':['Spite Padrin','OTAIR','Spite Xurimp','Leafeon','Spite Toxic','nedibs'],
+    'spite':['Spite Padrin','OTAIR','Spite Xurimp','Leafeon','Spite Toxic','nedibs','Jaegerjaquez'],
     'space-neo':['SN5 JhonnyB','SN5 Hollz','SN5 Haruki','SN5 Darksit','Oni','SN5 mtsINSIDER'],
     'nrg':['NRG Akashi','Brida','uTx','Jijoca De Mel','Strat'],
     'arcadia-silver':['ByARC Gladiador','Darth','ByARC ALBAFICA','ByARC Aspas','ByARC Ret'],
@@ -257,7 +257,7 @@ window.LSLOL_WIKI = {
   ['Well','Wellk'],
   ['Lobo Gozador','Jijoca','Jijoca De Mel','Uzi'],
   ['nedibs','caçador','Nedib','O MÓI TRIPA','Extintor'],
-  ['Sphuleta','Chapeuzinho'],
+  ['Sphuleta','Chapeuzinho','Jaegerjaquez'],
   ['zuoeni','Tibiti'],
   ['OLiee','OLIEE'],
   ['Kallifon','Effect'],
@@ -299,6 +299,8 @@ window.LSLOL_WIKI = {
   }
  },
  transfers: [
+  {date:'2026-12-09', player:'Traíra#0102', from:'teams-938aade6', to:'teams-d1e43c78', note:'Saiu da Chinatown, eliminada nos playoffs, e foi para a Atlas como suporte titular. Inclusão no elenco aprovada pela organização por força maior (os elencos estão travados desde 20/11).'},
+  {date:'2026-12-09', player:'ByARC Dr Clawz#2410', from:'teams-d1e43c78', to:'teams-d1e43c78', note:'Com a chegada do Traíra, passou de suporte titular para a reserva da Atlas. Informado pela organização.'},
   {date:'2026-11-25', player:'kavi', from:'arcadia', to:null, note:'Saiu da reserva da Arcadia Bydesk e está como free agent. Informado pela organização (data aproximada).'},
   {date:'2026-11-21', player:'SM5 Little messi#SM5', from:'teams-992ac40c', to:'teams-1a4c86cf', note:'Saiu da Space Monkeys e foi para a Night Wolves.'},
   {date:'2026-11-20', player:'SM5 Neybyu#SM5', from:'teams-992ac40c', to:'teams-938aade6', note:'Saiu da Space Monkeys, que deixou o Regional, e foi para a Chinatown.'},

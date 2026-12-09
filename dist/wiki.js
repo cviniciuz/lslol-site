@@ -66,6 +66,11 @@
    const last = Math.max(...p.apps.map(a=>a.ti));
    p.teams = p.apps.filter(a=>a.ti===last).map(a=>({key:a.team, role:a.role})).filter((x,i,arr)=>arr.findIndex(y=>y.key===x.key)===i);
    p.current = p.apps.some(a=>a.t.regional);
+   // transferência oficial depois do elenco: o time de origem deixa de ser "atual" (ex.: Traíra, Chinatown → Atlas)
+   if (p.teams.length>1) W.transfers.filter(x=>x.from&&x.to&&x.from!==x.to&&pid(x.player)===p.slug&&!RUMOR.test(x.note||'')).sort((a,b)=>a.date.localeCompare(b.date)).forEach(x=>{
+    const f=tkey(x.from), t=tkey(x.to), i=p.teams.findIndex(y=>y.key===t);
+    if (i>=0 && p.teams.some(y=>y.key===f)){ p.teams=p.teams.filter(y=>y.key!==f); p.teams.unshift(...p.teams.splice(p.teams.findIndex(y=>y.key===t),1)); }
+   });
    const mn=(W.mainNick||{})[p.slug]; if (mn){ p.nicks.add(nick(p.name)); p.name=mn; p.nicks.add(mn); }
   }
   for (const sp of (STATS?.players||[])) {
